@@ -1,0 +1,349 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="BCD_FPS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\BCD_FPS.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="BCD_INPUT" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\BCD_INPUT.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Boost_FPS_In_Games" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Boost FPS In Games.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-8</value>
+  </data>
+  <data name="Clean_Windows" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Clean Windows.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Clear_Temp" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Clear Temp.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="csrss_exe_Realtime_Priority" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\csrss.exe Realtime Priority.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="CursorBlinkRate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\CursorBlinkRate.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Decreased_Input_Lag" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Decreased Input Lag.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="Desabilitar_AMS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar AMS.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Anti_Malware" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar Anti Malware.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_FSO_Globally" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar FSO Globally.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Game_DVR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar Game DVR.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_HPET" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Desabilitar HPET.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Prefetch" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar Prefetch.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Serviços" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Desabilitar Serviços.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_sincronização_remota" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar sincronização remota.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Telemetry_1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar Telemetry 1.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Desabilitar_Telemetry_2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Desabilitar Telemetry 2.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Diminuir_MsTeclado" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Diminuir_MsTeclado.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="Disable_Automatic_Maintenance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Automatic Maintenance.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Boot_Screen_Animation" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Boot Screen Animation.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Clear_Pagefile_at_Shutdown" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Clear Pagefile at Shutdown.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_DEP" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable DEP.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Diagnostics___Telemetry_Services" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Diagnostics _ Telemetry Services.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Dynamic_Tick" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Dynamic Tick.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Extra_Unnecessary_Services" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Extra Unnecessary Services.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Hyper_Virtualization" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Hyper Virtualization.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Login_Logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Login Logo.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Nagles_Algorithm" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Nagles Algorithm.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Network_Usage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Network Usage.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Notification_Center" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Notification Center.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Power_Throttling" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Power Throttling.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Prefetcher" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Prefetcher.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Spectre_and_Meltdown" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Spectre and Meltdown.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Superfetch" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Disable Superfetch.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Trusted_Platform_Module" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Trusted Platform Module.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Disable_Windows_HPET" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Disable Windows HPET.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Execute_Para_Deixar_o_Windows_Mais_Rápido" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Execute Para Deixar o Windows Mais Rápido.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="FiveM_Boost" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\FiveM Boost.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="FPS_Boost_1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\FPS Boost 1.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="FPS_Boost_2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\FPS Boost 2.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="FPS_Boost_3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\FPS Boost 3.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Game_Optimizations" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Game Optimizations.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="GPU_Priority" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\GPU Priority.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="GPU_Propriétaire" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\GPU Propriétaire.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="HighEndSysFpsInput" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\HighEndSysFpsInput.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="Input_Delay_Reduction" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Input Delay Reduction.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Legacy_TSC" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Legacy TSC.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Liberar_uso_de_CPU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Liberar uso de CPU.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Limpeza_exe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Limpeza.exe.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Lower_Latency" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Lower Latency.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="M2_MarkC_Windows_10_Mouse_Fix" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\M2 MarkC Windows 10 Mouse Fix.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Memory_Optmizer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Memory Optmizer.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MenuShowDelay" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\MenuShowDelay.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Monitor_Latency" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Monitor Latency.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MouseHoverTime" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\MouseHoverTime.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="No_Folder_Options" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\No Folder Options.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Optimize_ALL_Windows_Settings" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Optimize ALL Windows Settings.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="OPTIONAL_Disable_Bluetooth_Services" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\OPTIONAL Disable Bluetooth Services.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="OPTIONAL_Disable_Download_Maps_Manager" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\OPTIONAL Disable Download Maps Manager.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="OPTIONAL_Disable_Xbox_Services" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\OPTIONAL Disable Xbox Services.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Pause_FlushDNS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Pause FlushDNS.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Ping_Boost" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\Ping Boost.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Processor_Scheduling" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Processor Scheduling.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Remover_Aceleração_do_Mouse" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Remover Aceleração do Mouse.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="SystemResponsiveness___GPU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\SystemResponsiveness + GPU.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Take_Ownership" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Take Ownership.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="Tweaks_de_Registro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\Tweaks de Registro.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_1_Delete_Temporary_Files" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\1 Delete Temporary Files.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_2_Delete_Log_Files" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\2 Delete Log Files.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_2_temp" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\2.temp.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_3_Delete_Windows_Update_Cache" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\3 Delete Windows Update Cache.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_3_Registro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\3.Registro.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_4_Registro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\4.Registro.cmd;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_6_Desabilitar_Opcoes_de_Energia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\regedits\6.Desabilitar Opcoes de Energia.reg;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="_8_Apps" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\FPS_Boost\cmds\8.Apps.bat;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+</root>

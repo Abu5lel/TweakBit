@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\ILMerge.3.0.29\build\ILMerge.props" Condition="Exists('..\packages\ILMerge.3.0.29\build\ILMerge.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{81FD2420-E282-4E7F-B3E0-93E5870BF2EF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>TweakBit</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>TweakBit.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.6.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Krypton.Toolkit, Version=90.25.2.55, Culture=neutral, PublicKeyToken=a87e673e9ecb6e8e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Krypton.Toolkit.90.25.2.55\lib\net472\Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveCharts, Version=0.9.7.0, Culture=neutral, PublicKeyToken=0bc1f845d1ebb8df, processorArchitecture=MSIL">
+      <HintPath>..\packages\LiveCharts.0.9.7\lib\net45\LiveCharts.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialSkin, Version=2.3.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialSkin.2.2.3.1\lib\net461\MaterialSkin.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NetworkInfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NetworkInfoForm.Designer.cs">
+      <DependentUpon>NetworkInfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PowerPlanForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PowerPlanForm.Designer.cs">
+      <DependentUpon>PowerPlanForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NetworkInfoForm.resx">
+      <DependentUpon>NetworkInfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PowerPlanForm.resx">
+      <DependentUpon>PowerPlanForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="FPS_Boost\cmds\1 Delete Temporary Files.cmd" />
+    <None Include="FPS_Boost\cmds\2 Delete Log Files.cmd" />
+    <None Include="FPS_Boost\cmds\2.temp.bat" />
+    <None Include="FPS_Boost\cmds\3 Delete Windows Update Cache.cmd" />
+    <None Include="FPS_Boost\cmds\4.Registro.cmd" />
+    <None Include="FPS_Boost\cmds\8.Apps.bat" />
+    <None Include="FPS_Boost\cmds\BCD_FPS.bat" />
+    <None Include="FPS_Boost\cmds\BCD_INPUT.bat" />
+    <None Include="FPS_Boost\cmds\Clear Temp.bat" />
+    <None Include="FPS_Boost\cmds\Desabilitar HPET.cmd" />
+    <None Include="FPS_Boost\cmds\Desabilitar Serviços.cmd" />
+    <None Include="FPS_Boost\cmds\Disable Boot Screen Animation.bat" />
+    <None Include="FPS_Boost\cmds\Disable DEP.bat" />
+    <None Include="FPS_Boost\cmds\Disable Dynamic Tick.bat" />
+    <None Include="FPS_Boost\cmds\Disable Hyper Virtualization.bat" />
+    <None Include="FPS_Boost\cmds\Disable Login Logo.bat" />
+    <None Include="FPS_Boost\cmds\Disable Trusted Platform Module.bat" />
+    <None Include="FPS_Boost\cmds\Disable Windows HPET.bat" />
+    <None Include="FPS_Boost\cmds\FPS Boost 1.bat" />
+    <None Include="FPS_Boost\cmds\FPS Boost 2.bat" />
+    <None Include="FPS_Boost\cmds\FPS Boost 3.bat" />
+    <None Include="FPS_Boost\cmds\Input Delay Reduction.bat" />
+    <None Include="FPS_Boost\cmds\Legacy TSC.bat" />
+    <None Include="FPS_Boost\cmds\Limpeza.exe.bat" />
+    <None Include="FPS_Boost\cmds\Lower Latency.bat" />
+    <None Include="FPS_Boost\cmds\Memory Optmizer.bat" />
+    <None Include="FPS_Boost\cmds\Monitor Latency.bat" />
+    <None Include="FPS_Boost\cmds\Pause FlushDNS.cmd" />
+    <None Include="FPS_Boost\cmds\Ping Boost.bat" />
+    <None Include="FPS_Boost\regedits\3.Registro.reg" />
+    <None Include="FPS_Boost\regedits\6.Desabilitar Opcoes de Energia.reg" />
+    <None Include="FPS_Boost\regedits\Boost FPS In Games.reg" />
+    <None Include="FPS_Boost\regedits\Clean Windows.reg" />
+    <None Include="FPS_Boost\regedits\csrss.exe Realtime Priority.reg" />
+    <None Include="FPS_Boost\regedits\CursorBlinkRate.reg" />
+    <None Include="FPS_Boost\regedits\Decreased Input Lag.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar AMS.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar Anti Malware.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar FSO Globally.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar Game DVR.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar Prefetch.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar sincronização remota.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar Telemetry 1.reg" />
+    <None Include="FPS_Boost\regedits\Desabilitar Telemetry 2.reg" />
+    <None Include="FPS_Boost\regedits\Diminuir_MsTeclado.reg" />
+    <None Include="FPS_Boost\regedits\Disable Automatic Maintenance.reg" />
+    <None Include="FPS_Boost\regedits\Disable Clear Pagefile at Shutdown.reg" />
+    <None Include="FPS_Boost\regedits\Disable Diagnostics _ Telemetry Services.reg" />
+    <None Include="FPS_Boost\regedits\Disable Extra Unnecessary Services.reg" />
+    <None Include="FPS_Boost\regedits\Disable Nagles Algorithm.reg" />
+    <None Include="FPS_Boost\regedits\Disable Network Usage.reg" />
+    <None Include="FPS_Boost\regedits\Disable Notification Center.reg" />
+    <None Include="FPS_Boost\regedits\Disable Power Throttling.reg" />
+    <None Include="FPS_Boost\regedits\Disable Prefetcher.reg" />
+    <None Include="FPS_Boost\regedits\Disable Spectre and Meltdown.reg" />
+    <None Include="FPS_Boost\regedits\Disable Superfetch.reg" />
+    <None Include="FPS_Boost\regedits\Execute Para Deixar o Windows Mais Rápido.reg" />
+    <None Include="FPS_Boost\regedits\FiveM Boost.reg" />
+    <None Include="FPS_Boost\regedits\Game Optimizations.reg" />
+    <None Include="FPS_Boost\regedits\GPU Priority.reg" />
+    <None Include="FPS_Boost\regedits\GPU Propriétaire.reg" />
+    <None Include="FPS_Boost\regedits\HighEndSysFpsInput.reg" />
+    <None Include="FPS_Boost\regedits\Liberar uso de CPU.reg" />
+    <None Include="FPS_Boost\regedits\M2 MarkC Windows 10 Mouse Fix.reg" />
+    <None Include="FPS_Boost\regedits\MenuShowDelay.reg" />
+    <None Include="FPS_Boost\regedits\MouseHoverTime.reg" />
+    <None Include="FPS_Boost\regedits\No Folder Options.reg" />
+    <None Include="FPS_Boost\regedits\Optimize ALL Windows Settings.reg" />
+    <None Include="FPS_Boost\regedits\OPTIONAL Disable Bluetooth Services.reg" />
+    <None Include="FPS_Boost\regedits\OPTIONAL Disable Download Maps Manager.reg" />
+    <None Include="FPS_Boost\regedits\OPTIONAL Disable Xbox Services.reg" />
+    <None Include="FPS_Boost\regedits\Processor Scheduling.reg" />
+    <None Include="FPS_Boost\regedits\Remover Aceleração do Mouse.reg" />
+    <None Include="FPS_Boost\regedits\SystemResponsiveness + GPU.reg" />
+    <None Include="FPS_Boost\regedits\Take Ownership.reg" />
+    <None Include="FPS_Boost\regedits\Tweaks de Registro.reg" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="57bb13f2-23a2-4c1c-a5fe-81cb30af61bd.ico" />
+    <Content Include="TweakBit.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\ILMerge.3.0.29\build\ILMerge.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ILMerge.3.0.29\build\ILMerge.props'))" />
+  </Target>
+</Project>
